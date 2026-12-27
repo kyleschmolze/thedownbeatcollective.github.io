@@ -685,6 +685,19 @@ GEO:37.854171699999995;-122.2934207
 STATUS:TENTATIVE
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20270102T220000Z
+DTEND:20270103T013000Z
+ORGANIZER;CN="The Downbeat":MAILTO:calendar-invite@lu.ma
+UID:evt-9OVt7bHCIpvkVS9@events.lu.ma
+SUMMARY:New Years 2026: BIG FLOW
+DESCRIPTION:Get up-to-date information at: https://luma.com/j5mhny3d\n\nAd
+ dress:\nThe Oakland Grove\nPark at Mcarther BART!\nOakland, CA\nUnited Sta
+ tes\n\nHosted by The Downbeat
+LOCATION:The Oakland Grove, 3630 Telegraph Ave, Oakland, CA 94609, USA
+GEO:37.8251263;-122.2650786
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20270105T020000Z
 DTEND:20270105T050000Z
 ORGANIZER;CN="The Downbeat":MAILTO:calendar-invite@lu.ma
